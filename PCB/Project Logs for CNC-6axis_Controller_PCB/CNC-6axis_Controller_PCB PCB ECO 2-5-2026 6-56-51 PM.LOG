@@ -1,0 +1,21 @@
+Removed Pin From Net: NetName=GND Pin=D4-C
+Removed Pin From Net: NetName=GND Pin=D5-C
+Removed Pin From Net: NetName=+3.3P Pin=R5-2
+Removed Pin From Net: NetName=+5 Pin=R6-2
+Removed Pin From Net: NetName=+3.3 Pin=U2-4
+Removed Pin From Net: NetName=+3.3P Pin=U3-4
+Change Component Description : Designator=F1 Old Description=Fuse Block, Cartridge, OMNI-BLOK Series, 125V, 10A, J-Lead New Description=Fuse Block, Cartridge, OMNI-BLOK Series, 125V, 10A, J-Lead | Littelfuse 01550900M
+Change Component Description : Designator=F2 Old Description=Fuse Block, Cartridge, OMNI-BLOK Series, 125V, 10A, J-Lead New Description=Fuse Block, Cartridge, OMNI-BLOK Series, 125V, 10A, J-Lead | Littelfuse 01550900M
+Change Component Description : Designator=F3 Old Description=Fuse Block, Cartridge, OMNI-BLOK Series, 125V, 10A, J-Lead New Description=Fuse Block, Cartridge, OMNI-BLOK Series, 125V, 10A, J-Lead | Littelfuse 01550900M
+Change Component Description : Designator=F4 Old Description=Fuse Block, Cartridge, OMNI-BLOK Series, 125V, 10A, J-Lead New Description=Fuse Block, Cartridge, OMNI-BLOK Series, 125V, 10A, J-Lead | Littelfuse 01550900M
+Change Component Description : Designator=F5 Old Description=Fuse Block, Cartridge, OMNI-BLOK Series, 125V, 10A, J-Lead New Description=Fuse Block, Cartridge, OMNI-BLOK Series, 125V, 10A, J-Lead | Littelfuse 01550900M
+Change Component Description : Designator=D3 Old Description=SMD LED 0603 INGAN GREEN New Description=SMD LED 0603 INGAN GREEN | Dialight 597-3326-607F
+Change Component Description : Designator=D6 Old Description=SMD LED 0603 INGAN GREEN New Description=SMD LED 0603 INGAN GREEN | Dialight 597-3326-607F
+Change Component Description : Designator=D7 Old Description=SMD LED 0603 INGAN GREEN New Description=SMD LED 0603 INGAN GREEN | Dialight 597-3326-607F
+Change Component Description : Designator=D11 Old Description=SMD LED 0603 INGAN GREEN New Description=SMD LED 0603 INGAN GREEN | Dialight 597-3326-607F
+Change Component Description : Designator=D13 Old Description=SMD LED 0603 INGAN GREEN New Description=SMD LED 0603 INGAN GREEN | Dialight 597-3326-607F
+Change Component Description : Designator=D15 Old Description=SMD LED 0603 INGAN GREEN New Description=SMD LED 0603 INGAN GREEN | Dialight 597-3326-607F
+Change Component Description : Designator=D17 Old Description=SMD LED 0603 INGAN GREEN New Description=SMD LED 0603 INGAN GREEN | Dialight 597-3326-607F
+Change Component Description : Designator=D19 Old Description=SMD LED 0603 INGAN GREEN New Description=SMD LED 0603 INGAN GREEN | Dialight 597-3326-607F
+Change Component Description : Designator=D21 Old Description=SMD LED 0603 INGAN GREEN New Description=SMD LED 0603 INGAN GREEN | Dialight 597-3326-607F
+Change Component Description : Designator=D23 Old Description=SMD LED 0603 INGAN GREEN New Description=SMD LED 0603 INGAN GREEN | Dialight 597-3326-607F
